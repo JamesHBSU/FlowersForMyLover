@@ -1,14 +1,14 @@
 #include <GL/glut.h>
 #include <cmath>
 
-float bloomScale = 0.05g;
+float bloomScale = 0.05f;
 const float PI = 3.14159f;
 
 void drawFlower(){
     glClear(GL_COLOR_BUFFER_BIT);
     glLoadIdentity();
 
-    glColor3f(1.0f. 0.4f, 0.7f);
+    glColor3f(1.0f, 0.4f, 0.7f);
     glBegin(GL_TRIANGLE_FAN);
     glVertex2f(00.0f, 0.0f);
     int k = 5; 
@@ -22,7 +22,7 @@ void drawFlower(){
     glEnd();
 
     glColor3f(1.0f, 0.85f, 0.0f);
-    glBegin(GL-TRIANGLE_FAN);
+    glBegin(GL_TRIANGLE_FAN);
     glVertex2f(0.0f, 0.0f);
     float centerRadius = bloomScale * 0.2f;
     for(float theta = 0; theta <= 2 * PI; theta += 0.1f){
